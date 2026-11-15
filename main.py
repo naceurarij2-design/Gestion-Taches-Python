@@ -1,3 +1,4 @@
+print("Bienvenue dans l'application de gestion des tâches !")
 tasks = []
 
 while True:
